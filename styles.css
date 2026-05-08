@@ -837,6 +837,31 @@ h3 {
   margin-bottom: var(--md);
 }
 
+.estimate-list {
+  list-style: none;
+  display: grid;
+  gap: 10px;
+  margin-bottom: var(--lg);
+}
+
+.estimate-list li {
+  position: relative;
+  padding-left: 24px;
+  font-size: 15px;
+  color: var(--text-muted);
+}
+
+.estimate-list li::before {
+  content: '';
+  position: absolute;
+  left: 0;
+  top: 10px;
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: var(--primary);
+}
+
 .form-group {
   margin-bottom: var(--sm);
 }

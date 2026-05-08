@@ -77,25 +77,3 @@ if (header) {
       : 'none';
   }, { passive: true });
 }
-
-// Simple form handling (placeholder until backend)
-const form = document.getElementById('contactForm');
-if (form) {
-  form.addEventListener('submit', (e) => {
-    e.preventDefault();
-
-    const btn = form.querySelector('button[type="submit"]');
-    const originalText = btn.textContent;
-
-    btn.textContent = 'Sent! We\'ll call you back.';
-    btn.style.background = '#2E7D55';
-    btn.disabled = true;
-
-    setTimeout(() => {
-      btn.textContent = originalText;
-      btn.style.background = '';
-      btn.disabled = false;
-      form.reset();
-    }, 4000);
-  });
-}
