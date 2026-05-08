@@ -1,0 +1,54 @@
+- generic [ref=e3]:
+  - banner [ref=e4]:
+    - generic [ref=e6]:
+      - search [ref=e8]:
+        - generic [ref=e9]
+      - generic [ref=e15]:
+        - link "Call us at (866) 800-7470" [ref=e16] [cursor=pointer]:
+          - /url: tel:(866) 800-7470
+        - list [ref=e20]
+    - link "Skip Main Navigation" [ref=e23] [cursor=pointer]:
+      - /url: "#content-jumpto"
+    - generic [ref=e27]:
+      - list [ref=e29]:
+        - listitem [ref=e30]
+      - menubar [ref=e33]:
+        - menuitem "House Cleaners" [ref=e34] [cursor=pointer]
+        - menuitem "Residential Services" [ref=e35] [cursor=pointer]
+        - menuitem "Commercial Services" [ref=e36] [cursor=pointer]
+        - menuitem "Signature Services" [ref=e37] [cursor=pointer]
+        - menuitem "About Us" [ref=e38] [cursor=pointer]
+    - region "Holiday promotion" [ref=e39]:
+      - generic [ref=e40]:
+        - paragraph [ref=e41]
+        - link "Buy A Gift Certificate For Mom" [ref=e43] [cursor=pointer]:
+          - /url: https://maidbrigade.com/gift-certificates
+  - main [ref=e46]:
+    - article [ref=e47]:
+      - generic [ref=e48]:
+        - generic [ref=e54]
+        - region "Holiday promotion" [ref=e241]
+        - generic [ref=e250]
+        - generic [ref=e278]
+        - generic [ref=e316]
+        - generic [ref=e342]
+        - generic [ref=e364]
+        - heading "What Our Customers Have To Say" [level=2] [ref=e401]
+        - generic [ref=e403]
+  - contentinfo [ref=e425]:
+    - generic [ref=e427]:
+      - figure [ref=e429]:
+        - img "White Maid Brigade Logo" [ref=e430]
+      - generic [ref=e431]:
+        - list [ref=e433]
+        - generic [ref=e456]
+    - generic [ref=e476]:
+      - paragraph [ref=e477]:
+        - text: ©
+        - time [ref=e478]: "2026"
+        - text: Maid Brigade. All rights reserved.
+      - list [ref=e479]:
+        - listitem [ref=e480]
+        - listitem [ref=e482]
+        - listitem [ref=e484]
+        - listitem [ref=e486]

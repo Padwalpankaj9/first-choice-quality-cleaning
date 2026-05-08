@@ -1,0 +1,45 @@
+- generic [active] [ref=e1]:
+  - alert [ref=e2]: Press Option+1 for screen-reader mode, Option+0 to cancel
+  - button "Use Website In a Screen-Reader Mode" [ref=e3]
+  - link "Accessibility Screen-Reader Guide, Feedback, and Issue Reporting | New window" [ref=e4] [cursor=pointer]:
+    - /url: https://accessibe.com/blog/knowledgebase/screen-reader-guide
+  - generic:
+    - generic:
+      - region "Skip Links":
+        - generic
+  - dialog [ref=e5]:
+    - generic [ref=e6]:
+      - img [ref=e7]
+      - text: Simplify Text
+    - button [ref=e9] [cursor=pointer]:
+      - img [ref=e10]
+  - 'button "Open accessiBe: accessibility options, statement and help" [ref=e13] [cursor=pointer]':
+    - generic:
+      - img [ref=e14]
+      - img
+      - img
+  - region "We value your privacy" [ref=e17]:
+    - generic [ref=e18]:
+      - button "Close" [ref=e19] [cursor=pointer]
+      - generic [ref=e20]:
+        - heading "We value your privacy" [level=2] [ref=e21]
+        - generic [ref=e22]
+  - generic [ref=e28]:
+    - generic [ref=e29]:
+      - banner [ref=e30]:
+        - generic
+        - strong [ref=e34]
+        - generic [ref=e37]
+      - main [ref=e82]:
+        - generic [ref=e83]
+      - complementary [ref=e522]:
+        - generic [ref=e523]
+      - contentinfo [ref=e566]:
+        - generic [ref=e568]
+        - generic [ref=e626]
+        - generic [ref=e661]
+    - generic [ref=e666]:
+      - heading "Request Your Free Estimate Today!" [level=3] [ref=e667]
+      - generic [ref=e670]:
+        - generic [ref=e671]
+        - button "Go!" [ref=e675] [cursor=pointer]

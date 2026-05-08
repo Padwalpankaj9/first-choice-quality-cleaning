@@ -1,0 +1,157 @@
+- generic [active] [ref=e1]:
+  - banner [ref=e2]:
+    - link "Skip to Main Content" [ref=e3] [cursor=pointer]:
+      - /url: "#main"
+    - link "Skip to Footer Content" [ref=e4] [cursor=pointer]:
+      - /url: "#footer"
+    - navigation [ref=e5]:
+      - link "White Neighborly logo." [ref=e8] [cursor=pointer]:
+        - /url: https://www.neighborly.com/
+        - img "White Neighborly logo." [ref=e9]: /NEI Global/Sites/OPUS 2/Molly Maid/_Assets/images/brand-logo/neighborly-logo-white.svg
+      - generic [ref=e12]:
+        - tablist [ref=e13]
+        - tablist [ref=e30]
+  - main [ref=e58]:
+    - generic [ref=e59]:
+      - link "Gift Box icon. Lighten Mom's Load with a Gift She'll Truly Appreciate. Learn More" [ref=e61] [cursor=pointer]:
+        - /url: /gift-certificates/
+        - generic [ref=e62]
+        - strong [ref=e66]
+      - button "Close" [ref=e68] [cursor=pointer]:
+        - generic [ref=e69]: Close
+        - img [ref=e70]
+    - generic [ref=e72]:
+      - generic [ref=e73]:
+        - img "Smiling woman in a pink polo shirt holding a towel, standing at a reception desk with shelves and plants behind her." [ref=e74]
+        - generic [ref=e78]
+      - list [ref=e108]:
+        - listitem [ref=e109]
+        - listitem [ref=e113]
+        - listitem [ref=e117]
+        - listitem [ref=e121]
+        - listitem [ref=e125]
+    - generic [ref=e130]:
+      - heading "How Can Molly Maid Help?" [level=2] [ref=e131]
+      - generic [ref=e132]:
+        - link "One-Time Cleaning" [ref=e133] [cursor=pointer]:
+          - /url: /our-services/one-time-cleaning/
+        - link "Recurring Cleans" [ref=e137] [cursor=pointer]:
+          - /url: /our-services/regular-cleaning-service/
+        - link "Home Cleaning" [ref=e141] [cursor=pointer]:
+          - /url: /our-services/move-out-cleaning/
+        - link "Apartments and Condos" [ref=e145] [cursor=pointer]:
+          - /url: /our-services/apartment-and-condo-cleaning/
+    - generic [ref=e150]:
+      - generic [ref=e151]:
+        - heading "How Molly Maid Can Help You" [level=2] [ref=e152]
+        - paragraph [ref=e153]: Our home cleaning services are designed to meet your needs. We don’t have contracts, and our services are completely worry-free and hassle-free. From kitchen countertops to the couches in the living room, our professionals don’t miss a spot, including those hard-to-clean areas of your home. In addition to regularly scheduled home cleans, we provide light commercial cleaning. If you are looking for light commercial cleaning, please let us know! We are happy to adjust our services to fit your needs.
+      - generic [ref=e154]:
+        - generic [ref=e155]
+        - generic [ref=e167]
+        - generic [ref=e179]
+        - generic [ref=e191]
+    - generic [ref=e205]:
+      - generic [ref=e206]:
+        - heading "What is The Neighborly Done Right Promise®?" [level=2] [ref=e207]
+        - paragraph [ref=e210]
+        - link "Learn More" [ref=e214] [cursor=pointer]:
+          - /url: /neighborly-done-right-promise-/
+      - img "Pair of Molly Maid professionals cleaning kitchen." [ref=e218]
+    - generic [ref=e221]:
+      - heading "Customer Reviews" [level=2] [ref=e223]
+      - generic [ref=e224]:
+        - generic [ref=e225]
+        - generic "Play Pause" [ref=e2247]
+      - link "See All Testimonials" [ref=e2251] [cursor=pointer]:
+        - /url: /reviews/
+    - generic [ref=e2253]:
+      - generic [ref=e2254]:
+        - heading "How Molly Maid Can Meet Your Cleaning Needs" [level=2] [ref=e2255]
+        - paragraph
+        - paragraph [ref=e2257]: At Molly Maid®, we take great pride in delivering the highest-quality residential cleaning services near you. We offer cleaning services and home cleaning tips to homeowners with the help of our well-trained home cleaning pros. Molly Maid does everything we can to ensure that you are left with a spic-and-span home after every cleaning visit.
+        - paragraph
+      - list [ref=e2258]:
+        - listitem [ref=e2259]
+        - listitem [ref=e2272]
+        - listitem [ref=e2285]
+        - listitem [ref=e2298]
+    - generic [ref=e2313]:
+      - generic [ref=e2314]:
+        - heading "Find a Molly Maid Near Me" [level=2] [ref=e2315]
+        - paragraph [ref=e2316]: Let us know how we can help you today.
+        - generic [ref=e2317]
+      - img "Molly Maid car with a map behind it." [ref=e2328]
+    - generic [ref=e2331]:
+      - generic [ref=e2332]:
+        - img "Stylized icon of four human figures symbolizing community or teamwork." [ref=e2333]
+        - generic [ref=e2334]
+      - link "Learn More" [ref=e2337] [cursor=pointer]:
+        - /url: /reviews/
+    - generic [ref=e2340]:
+      - generic [ref=e2342]:
+        - heading "Why Choose Us?" [level=2] [ref=e2344]
+        - list [ref=e2346]
+      - img "A pair of Molly Maid maids cleaning a kitchen." [ref=e2365]
+    - generic [ref=e2367]:
+      - generic [ref=e2368]:
+        - heading "Home Cleaning Services We Provide" [level=2] [ref=e2369]
+        - generic [ref=e2370]
+      - generic [ref=e2376]:
+        - generic
+        - list [ref=e2377]
+    - generic [ref=e2398]:
+      - generic [ref=e2399]:
+        - generic [ref=e2400]
+        - generic [ref=e2405]
+        - generic [ref=e2414]
+        - generic [ref=e2423]
+      - generic [ref=e2432]:
+        - generic [ref=e2433]
+        - generic [ref=e2438]
+        - generic [ref=e2447]
+        - generic [ref=e2456]
+    - generic [ref=e2467]:
+      - generic [ref=e2468]:
+        - heading "Reliable Answers to Our Most Common Questions" [level=2] [ref=e2469]
+        - paragraph [ref=e2473]: Have more questions about your home cleaning appointment? Check out our FAQ page.
+      - generic [ref=e2474]:
+        - generic [ref=e2475]: FAQ
+        - list [ref=e2476]
+      - link "See All FAQs" [ref=e2583] [cursor=pointer]:
+        - /url: /faqs/
+    - generic [ref=e2588]:
+      - img "Smiling Molly Maid employee standing outside with her arms crossed." [ref=e2591]
+      - generic [ref=e2592]:
+        - generic [ref=e2593]
+        - generic [ref=e2598]: Start your career with us today. We offer exciting opportunities for growth and success!
+        - link "View All Open Positions" [ref=e2600] [cursor=pointer]:
+          - /url: https://jobs.mollymaid.com/
+  - contentinfo [ref=e2603]:
+    - generic [ref=e2606]:
+      - generic [ref=e2607]:
+        - link "Molly Maid logo." [ref=e2608] [cursor=pointer]:
+          - /url: /
+        - link "Neigborly logo with tagline." [ref=e2612] [cursor=pointer]:
+          - /url: https://www.neighborly.com/
+      - generic [ref=e2614]: Molly Maid is part of the Neighborly family of home service providers.
+      - paragraph [ref=e2615]: Searching through dozens of home service providers is a thing of the past. Rely on Neighborly’s national network of trusted, local home service professionals for all your home service needs.
+      - generic [ref=e2616]:
+        - generic [ref=e2617]
+        - generic [ref=e2622]
+    - generic [ref=e2633]:
+      - generic [ref=e2634]:
+        - generic [ref=e2635]
+        - generic [ref=e2665]
+      - list
+      - separator [ref=e2703]
+      - generic [ref=e2704]:
+        - paragraph [ref=e2706]: "This information is not intended as an offer to sell, or the solicitation of an offer to buy, a franchise. It is for information purposes only. Currently, the following states regulate the offer and sale of franchises: California, Hawaii, Illinois, Indiana, Maryland, Michigan, Minnesota, New York, North Dakota, Oregon, Rhode Island, South Dakota, Virginia, Washington, and Wisconsin. If you are a resident of or want to locate a franchise in one of these states, we will not offer you a franchise unless and until we have complied with applicable pre-sale registration and disclosure requirements in your state."
+        - generic [ref=e2707]: A clean you can count on.®
+    - generic [ref=e2709]:
+      - list [ref=e2710]:
+        - listitem [ref=e2711]
+        - listitem [ref=e2713]
+        - listitem [ref=e2715]
+        - listitem [ref=e2717]
+        - listitem [ref=e2719]
+      - paragraph [ref=e2724]: © 2026 Neighborly Company and its affiliates. All rights reserved. Neighborly is a registered trademark of Neighborly Assetco LLC. Molly Maid is a registered trademark of Molly Maid SPV LLC. This site and all of its content is protected under applicable law, including laws of the U.S. and other countries. Each location is independently owned and operated. Services may vary by location. Our calls and in-person appointments will be recorded for quality and training purposes. Please contact the franchise location for additional information.
