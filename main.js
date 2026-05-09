@@ -34,7 +34,7 @@ if (mobileCta && hero) {
 
 // Scroll reveal for sections
 const revealElements = document.querySelectorAll(
-  '.service-card, .why-item, .process-step, .area-content, .contact-content, .contact-card'
+  '.service-card, .why-photo, .why-item, .area-content, .area-photo-card, .contact-content, .contact-photo, .contact-card'
 );
 
 if (revealElements.length > 0) {

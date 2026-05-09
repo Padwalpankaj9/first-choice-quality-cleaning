@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 150" role="img" aria-labelledby="title desc">
+  <title id="title">First Choice Quality Cleaning LLC logo</title>
+  <desc id="desc">A clean house and window mark above the First Choice Quality Cleaning LLC wordmark.</desc>
+  <g transform="translate(132 0)">
+    <path d="M14 48 L48 16 L82 48" fill="none" stroke="#0F4D42" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M22 42 V58" fill="none" stroke="#0F4D42" stroke-width="7" stroke-linecap="round"/>
+    <path d="M18 64 C34 58 62 58 78 64" fill="none" stroke="#0F4D42" stroke-width="4" stroke-linecap="round"/>
+    <g fill="#6B8F7A">
+      <rect x="41" y="40" width="8" height="8" rx="1"/>
+      <rect x="52" y="40" width="8" height="8" rx="1"/>
+      <rect x="41" y="51" width="8" height="8" rx="1"/>
+      <rect x="52" y="51" width="8" height="8" rx="1"/>
+    </g>
+    <path d="M76 10 L79 19 L88 22 L79 25 L76 34 L73 25 L64 22 L73 19 Z" fill="#D7B46A"/>
+  </g>
+  <text x="180" y="108" text-anchor="middle" font-family="DM Sans, Inter, Arial, sans-serif" font-size="42" font-weight="700" fill="#0F4D42">First Choice</text>
+  <line x1="72" y1="128" x2="112" y2="128" stroke="#6B8F7A" stroke-width="2"/>
+  <text x="180" y="134" text-anchor="middle" font-family="DM Sans, Inter, Arial, sans-serif" font-size="16" font-weight="600" letter-spacing="3" fill="#6B8F7A">QUALITY CLEANING LLC</text>
+  <line x1="248" y1="128" x2="288" y2="128" stroke="#6B8F7A" stroke-width="2"/>
+</svg>

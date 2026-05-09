@@ -3,3 +3,4 @@ excalidraw.log
 .vercel/
 node_modules/
 .DS_Store
+assets/generated/logo-concepts.png

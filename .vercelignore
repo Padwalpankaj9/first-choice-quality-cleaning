@@ -1,0 +1,11 @@
+.git
+.vercel
+node_modules
+.DS_Store
+
+# Planning and research files are useful in GitHub, but not part of the public site deploy.
+*.md
+research
+
+# Internal concept sheet, not used by the website.
+assets/generated/logo-concepts.png
